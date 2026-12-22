@@ -1,50 +1,47 @@
-# Hi, I'm Shubh Dosi 👋
+# Shubh Dosi
 
-**B.Tech CSE (AI & ML) student at JECRC University**
+**B.Tech CSE (AI & ML) student · JECRC University**
 
-I enjoy building web experiences, exploring AI-assisted development, and strengthening my programming and problem-solving fundamentals. I learn by turning ideas into projects, testing what I build, and documenting the work honestly.
+I build practical web applications and explore how AI can make everyday workflows more useful. I enjoy taking an idea from a rough concept to a working interface, learning the engineering behind it, and improving it through iteration.
 
-[GitHub](https://github.com/shubhdosi012) · [LinkedIn](https://www.linkedin.com/in/shubh-dosi-575323311/) · [LeetCode](https://leetcode.com/u/shubhdosi012/)
+<p align="left">
+  <a href="https://shubhdosi012.github.io/Shubh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shubh-dosi-575323311/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/shubhdosi012/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://github.com/shubhdosi012"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-## What I'm learning
+## Focus areas
 
-- **Programming:** C, C++, and Python
-- **Problem solving:** data structures, algorithms, and regular coding practice
-- **Web development:** HTML, CSS, JavaScript, React, and TypeScript
-- **AI & ML:** foundations and practical AI-powered application workflows
-- **Developer tools:** Git, GitHub, VS Code, and deployment workflows
+- **Programming:** C, C++, Python, JavaScript, TypeScript
+- **Web development:** React, HTML, CSS, Vite, Tailwind CSS
+- **AI & ML:** foundations, AI-powered application workflows, and practical experimentation
+- **Developer workflow:** Git, GitHub, debugging, documentation, and deployment with Vercel
 
-## Selected projects
+## Featured work
 
-### [CareerLens AI](https://github.com/shubhdosi012/CareerLens-AI)
-A career companion project focused on resume feedback, job matching, skill-gap exploration, interview practice, and career planning. Check the repository README for setup requirements and which AI/backend integrations need configuration.
+| Project | What it does | Code / Demo |
+|---|---|---|
+| **CareerLens AI** | Career companion for resume feedback, job matching, skill-gap exploration, interview practice, and career planning. | [Source](https://github.com/shubhdosi012/CareerLens-AI) · [Live demo](https://career-lens-ai-nine-chi.vercel.app/) |
+| **StudyOS** | Student productivity workspace for academic progress, assignments, tasks, attendance, CGPA, study planning, exam preparation, notes, and analytics. | [GitHub Pages demo](https://shubhdosi012.github.io/StudyOS/) · [Vercel deployment](https://study-os-six-azure.vercel.app/) |
+| **BharatYatra AI** | India travel planner with destination discovery, filters, itinerary planning, budget estimates, and English/Hindi support. | [Source](https://github.com/shubhdosi012/DL-Project) · [Vercel deployment](https://dl-project-iota.vercel.app/) |
+| **E-Commerce Inventory Management** | Student project exploring a storefront and inventory dashboard with browser-local demo data. | [Source](https://github.com/shubhdosi012/ecommerce-class-project) · [Vercel deployment](https://ecommerce-inventory-management-six.vercel.app/) |
+| **Personal Portfolio** | My portfolio website for sharing my background, projects, and learning journey. | [Source](https://github.com/shubhdosi012/Shubh-Portfolio) · [Website](https://shubhdosi012.github.io/Shubh-Portfolio/) |
+| **Shubh Dosi Verse** | Separate college project exploring a responsive portfolio-style interface. | [Source](https://github.com/shubhdosi012/shubh-class-project) |
 
-### [BharatYatra AI](https://github.com/shubhdosi012/DL-Project)
-A browser-first India travel planner with destination discovery, filters, itinerary planning, budget estimates, and English/Hindi support. The project README documents its local data and optional voice integration.
+*Some Vercel deployments may have access protection enabled. The GitHub Pages portfolio links are provided as public alternatives where available. StudyOS source code is currently private.*
 
-### [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project)
-A college project exploring a sample storefront and inventory dashboard with browser-local demo data.
+## How I build
 
-[Live demo](https://ecommerce-inventory-management-six.vercel.app/)
-
-### [Shubh Dosi Verse](https://github.com/shubhdosi012/shubh-class-project)
-A separate Lovable-assisted college project exploring a responsive portfolio-style interface. It is distinct from my main personal portfolio.
-
-### [My Personal Portfolio](https://github.com/shubhdosi012/Shubh-Portfolio)
-My own portfolio website, built with HTML, CSS, and JavaScript to share my background, projects, and learning journey.
-
-[Open portfolio](https://shubhdosi012.github.io/Shubh-Portfolio/)
-
-## How I approach projects
-
-- Start with a clear problem and a manageable first version.
-- Test important user flows, edge cases, and responsive layouts.
+- Start with a clear user problem and a focused first version.
+- Keep project documentation and setup steps understandable.
+- Test important flows and responsive layouts before calling a feature complete.
 - Keep API keys and private configuration out of source control.
-- Clearly distinguish working integrations from demo or local-only behaviour.
-- Improve projects incrementally and document how to run them.
+- Be transparent about demo data, local-only storage, and optional integrations.
 
-## Let's connect
+## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/shubh-dosi-575323311/)
-- [LeetCode](https://leetcode.com/u/shubhdosi012/)
-- [GitHub](https://github.com/shubhdosi012)
+- **Portfolio:** [shubhdosi012.github.io/Shubh-Portfolio](https://shubhdosi012.github.io/Shubh-Portfolio/)
+- **LinkedIn:** [linkedin.com/in/shubh-dosi-575323311](https://www.linkedin.com/in/shubh-dosi-575323311/)
+- **LeetCode:** [leetcode.com/u/shubhdosi012](https://leetcode.com/u/shubhdosi012/)
+- **Email:** [shubhdosi012@gmail.com](mailto:shubhdosi012@gmail.com)
