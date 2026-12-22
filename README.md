@@ -1,53 +1,49 @@
-# Hi, I'm Shubh Dosi
+# Hi, I'm Shubh Dosi 👋
 
 **B.Tech CSE (AI & ML) student at JECRC University**
 
-I am building strong programming fundamentals through college coursework, independent coding practice, and web projects. My current priorities are C/C++, Python, data structures and algorithms, GitHub, and AI/ML foundations.
+I enjoy building web experiences, exploring AI-assisted development, and strengthening my programming and problem-solving fundamentals. I learn by turning ideas into projects, testing what I build, and documenting the work honestly.
 
 [GitHub](https://github.com/shubhdosi012) · [LinkedIn](https://www.linkedin.com/in/shubh-dosi-575323311/) · [LeetCode](https://leetcode.com/u/shubhdosi012/)
 
-## Current focus
+## What I'm learning
 
 - **Programming:** C, C++, and Python
-- **Problem solving:** data structures and algorithms
-- **Web basics:** HTML, CSS, JavaScript, and React fundamentals
-- **Tools:** Git, GitHub, VS Code, and deployment workflows
-- **Long-term learning:** AI/ML foundations and practical software projects
+- **Problem solving:** data structures, algorithms, and regular coding practice
+- **Web development:** HTML, CSS, JavaScript, React, and TypeScript
+- **AI & ML:** foundations and practical AI-powered application workflows
+- **Developer tools:** Git, GitHub, VS Code, and deployment workflows
 
-## Featured projects
+## Selected projects
 
-### My Personal Portfolio — built by me
+### [CareerLens AI](https://github.com/shubhdosi012/CareerLens-AI)
+A career companion project focused on resume feedback, job matching, skill-gap exploration, interview practice, and career planning. Check the repository README for setup requirements and which AI/backend integrations need configuration.
 
-My original portfolio website, built with HTML, CSS, and JavaScript to present my background, learning progress, and projects.
+### [BharatYatra AI](https://github.com/shubhdosi012/DL-Project)
+A browser-first India travel planner with destination discovery, filters, itinerary planning, budget estimates, and English/Hindi support. The project README documents its local data and optional voice integration.
 
-[Source code](https://github.com/shubhdosi012/Shubh-Portfolio) · [Website](https://shubhdosi012.github.io/Shubh-Portfolio/)
+### [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project)
+A college project exploring a sample storefront and inventory dashboard with browser-local demo data.
 
-### E-Commerce Inventory Management — Lovable college project
+[Live demo](https://ecommerce-inventory-management-six.vercel.app/)
 
-A college AI-class project exploring a sample product storefront and inventory dashboard.
+### [Shubh Dosi Verse](https://github.com/shubhdosi012/shubh-class-project)
+A separate Lovable-assisted college project exploring a responsive portfolio-style interface. It is distinct from my main personal portfolio.
 
-[Source code](https://github.com/shubhdosi012/ecommerce-class-project) · [Live demo](https://ecommerce-inventory-management-six.vercel.app/)
+### [My Personal Portfolio](https://github.com/shubhdosi012/Shubh-Portfolio)
+My own portfolio website, built with HTML, CSS, and JavaScript to share my background, projects, and learning journey.
 
-### Shubh Dosi Verse — Lovable college project
+[Open portfolio](https://shubhdosi012.github.io/Shubh-Portfolio/)
 
-A separate AI-class portfolio-style website created with Lovable to explore responsive UI and AI-assisted development.
+## How I approach projects
 
-[Source code](https://github.com/shubhdosi012/shubh-class-project)
+- Start with a clear problem and a manageable first version.
+- Test important user flows, edge cases, and responsive layouts.
+- Keep API keys and private configuration out of source control.
+- Clearly distinguish working integrations from demo or local-only behaviour.
+- Improve projects incrementally and document how to run them.
 
-### Programming Lab
-
-C fundamentals, Python exercises, small projects, and a practice tracker.
-
-[Source code](https://github.com/shubhdosi012/Programming-Lab)
-
-## How I learn
-
-- Understand a concept, then try writing code independently
-- Test normal, boundary, and invalid inputs
-- Document projects clearly and keep claims accurate
-- Focus on consistent learning and college fundamentals
-
-## Connect
+## Let's connect
 
 - [LinkedIn](https://www.linkedin.com/in/shubh-dosi-575323311/)
 - [LeetCode](https://leetcode.com/u/shubhdosi012/)
