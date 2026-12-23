@@ -26,10 +26,9 @@ I build practical web applications and explore how AI can make everyday workflow
 | **E-Commerce Inventory Management** | Student project exploring a storefront and inventory dashboard with browser-local demo data. | [Code](https://github.com/shubhdosi012/ecommerce-class-project) · [Live](https://ecommerce-inventory-management-six.vercel.app/) |
 | **Shubh Dosi Verse** | Lovable-assisted college project exploring a responsive portfolio-style interface. | [Code](https://github.com/shubhdosi012/shubh-class-project) · [Preview](https://shubh-dosi-verse.lovable.app/) |
 | **CareerLens AI** | Career companion for resume feedback, job matching, skill-gap exploration, interview practice, and career planning. | [Code](https://github.com/shubhdosi012/CareerLens-AI) · [Live](https://career-lens-ai-nine-chi.vercel.app/) |
-| **StudyOS** | Student productivity workspace for academic progress, assignments, attendance, CGPA, study planning, notes, and analytics. | [GitHub Pages](https://shubhdosi012.github.io/StudyOS/) · [Vercel](https://study-os-six-azure.vercel.app/) |
 | **Personal Portfolio** | My personal website for sharing my background, selected work, and learning journey. | [Code](https://github.com/shubhdosi012/Shubh-Portfolio) · [Live](https://shubh-portfolio-three-taupe.vercel.app/) |
 
-> Some Vercel preview/deployment URLs may require access depending on deployment protection settings. StudyOS and CareerLens AI are intentionally listed for reference; their projects are not part of the current upgrade work.
+> Some Vercel preview/deployment URLs may require access depending on deployment protection settings.
 
 ## Learning
 
