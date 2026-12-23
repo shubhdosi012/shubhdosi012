@@ -18,14 +18,21 @@ I build practical web applications and explore how AI can make everyday workflow
 - **AI & ML:** foundations, AI-powered application workflows, and practical experimentation
 - **Tools:** Git, GitHub, debugging, documentation, and Vercel deployments
 
-## Selected projects
+## Selected class projects
+
+The following applications were developed as academic/class projects.
 
 | Project | Overview | Repository / live link |
 |---|---|---|
-| **BharatYatra AI** | India travel planner with destination discovery, filters, itinerary planning, budget estimates, and English/Hindi support. | [Code](https://github.com/shubhdosi012/DL-Project) · [Live](https://dl-project-iota.vercel.app/) |
-| **E-Commerce Inventory Management** | Student project exploring a storefront and inventory dashboard with browser-local demo data. | [Code](https://github.com/shubhdosi012/ecommerce-class-project) · [Live](https://ecommerce-inventory-management-six.vercel.app/) |
-| **Shubh Dosi Verse** | Lovable-assisted college project exploring a responsive portfolio-style interface. | [Code](https://github.com/shubhdosi012/shubh-class-project) · [Preview](https://shubh-dosi-verse.lovable.app/) |
-| **CareerLens AI** | Career companion for resume feedback, job matching, skill-gap exploration, interview practice, and career planning. | [Code](https://github.com/shubhdosi012/CareerLens-AI) · [Live](https://career-lens-ai-nine-chi.vercel.app/) |
+| **BharatYatra AI** | Class project: India travel planner with destination discovery, filters, itinerary planning, budget estimates, and English/Hindi support. | [Code](https://github.com/shubhdosi012/DL-Project) · [Live](https://dl-project-iota.vercel.app/) |
+| **E-Commerce Inventory Management** | Class project: storefront and inventory dashboard exploring browser-local demo data. | [Code](https://github.com/shubhdosi012/ecommerce-class-project) · [Live](https://ecommerce-inventory-management-six.vercel.app/) |
+| **Shubh Dosi Verse** | Class project: Lovable-assisted exploration of a responsive portfolio-style interface. | [Code](https://github.com/shubhdosi012/shubh-class-project) · [Preview](https://shubh-dosi-verse.lovable.app/) |
+| **CareerLens AI** | Class project: career companion for resume feedback, job matching, skill-gap exploration, interview practice, and career planning. | [Code](https://github.com/shubhdosi012/CareerLens-AI) · [Live](https://career-lens-ai-nine-chi.vercel.app/) |
+
+## Personal work
+
+| Project | Overview | Repository / live link |
+|---|---|---|
 | **Personal Portfolio** | My personal website for sharing my background, selected work, and learning journey. | [Code](https://github.com/shubhdosi012/Shubh-Portfolio) · [Live](https://shubh-portfolio-three-taupe.vercel.app/) |
 
 > Some Vercel preview/deployment URLs may require access depending on deployment protection settings.
